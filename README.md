@@ -1,1 +1,1 @@
-You Need To open the file with roblox studio to look at it
+You Need To open The NoobWarTycoonFile.rbxl file with roblox studio to acess the code and setup in project
